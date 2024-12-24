@@ -6,6 +6,15 @@
 - 1개월 전 뉴스까지만 검색가능
 - 뉴스 공표후 24시간 후 부터 검색가능 
 ### 사용법
+엔드포인트
+- /v2/everything
+https://newsapi.org/v2/everything?q={검색어}&apiKey={키값}
+- /v2/top-headlines
+https://newsapi.org/v2/top-headlines?country={국가코드}&apiKey={키값}
+- /v2/top-headlines/sources
+https://newsapi.org/v2/top-headlines/sources?apiKey={키값}
+
+GET https://newsapi.org/v2/top-headlines/sources?apiKey=API_KEY
 https://newsapi.org/v2/everything?q={검색어}&apiKey={키값}
 
 ```
