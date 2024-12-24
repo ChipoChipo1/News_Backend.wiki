@@ -1,3 +1,12 @@
 ## 뉴스 데이터 api<br>
-- [news api](https://newsapi.org/)
-- [딥서치 뉴스 api](https://news.deepsearch.com/)
+[news api](https://newsapi.org/)
+- 할당량: 하루100건
+- 제공: 150000개의 뉴스소스및 블로그에서 검색기능제공
+- 제한
+-- 1개월 전 뉴스까지만 검색가능
+-- 뉴스 공표후 24시간 후 부터 검색가능 
+
+[딥서치 뉴스 api](https://news.deepsearch.com/)
+- 서비스: 딥서치 뉴스 api 키
+- 할당량 : 월 300건 무료
+- 제공: 국내150곳 /해외 50곳 뉴스 검색기능
